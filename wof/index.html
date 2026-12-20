@@ -89,7 +89,9 @@
         <td>
             Show Wheel of Fortune stats: spins, hits of each kind, streaks, and more.<br/><br/>
             Optional parameter: <code>[@user]</code>, or <code>global</code> for everyone's stats combined.<br/><br/>
-            Add <code>-coins</code> to see coin stats instead: balance, coins earned and spent, and jokers bought.
+            Add <code>-coins</code> to see coin stats instead: balance, coins earned and spent, and jokers
+            bought.<br/><br/>
+            Add <code>-legacy</code> to see the final stats of the Wheel of Fortune 1.0 instead.
         </td>
         <td>
             <code>-stats</code><br/>
@@ -97,7 +99,10 @@
             <code>-stats global</code><br/>
             <code>-stats -coins</code><br/>
             <code>-stats -coins @user</code><br/>
-            <code>-stats -coins global</code>
+            <code>-stats -coins global</code><br/>
+            <code>-stats -legacy</code><br/>
+            <code>-stats -legacy @user</code><br/>
+            <code>-stats -legacy global</code>
         </td>
     </tr>
     <tr>
@@ -105,12 +110,16 @@
         <td>
             Show pack stats: how many packs were opened and how good they were, whether today's daily pack was
             opened, and how many extra packs are waiting.<br/><br/>
-            Optional parameter: <code>[@user]</code> or <code>global</code>.
+            Optional parameter: <code>[@user]</code> or <code>global</code>.<br/><br/>
+            Add <code>-legacy</code> to see the packs opened in the Wheel of Fortune 1.0 instead.
         </td>
         <td>
             <code>-packs</code><br/>
             <code>-packs @user</code><br/>
-            <code>-packs global</code>
+            <code>-packs global</code><br/>
+            <code>-packs -legacy</code><br/>
+            <code>-packs -legacy @user</code><br/>
+            <code>-packs -legacy global</code>
         </td>
     </tr>
     <tr>
@@ -130,13 +139,16 @@
         <td>
             Show your position on each leaderboard.<br/><br/>
             Optional parameter: <code>[@user]</code><br/><br/>
-            Add <code>-coins</code> to see your position on the coin leaderboards.
+            Add <code>-coins</code> to see your position on the coin leaderboards.<br/><br/>
+            Add <code>-legacy</code> to see your final position on the Wheel of Fortune 1.0 leaderboards.
         </td>
         <td>
             <code>-rank</code><br/>
             <code>-rank @user</code><br/>
             <code>-rank -coins</code><br/>
-            <code>-rank -coins @user</code>
+            <code>-rank -coins @user</code><br/>
+            <code>-rank -legacy</code><br/>
+            <code>-rank -legacy @user</code>
         </td>
     </tr>
     <tr>
@@ -144,11 +156,13 @@
         <td>
             Show the leaderboards: most spins, most packs, most rare hits, and best/worst streaks.<br/><br/>
             Add <code>-coins</code> for the coin leaderboards: richest, most earned and most spent.<br/><br/>
+            Add <code>-legacy</code> for the final leaderboards of the Wheel of Fortune 1.0.<br/><br/>
             <i>Not available while the stream is live.</i>
         </td>
         <td>
             <code>-lb</code><br/>
-            <code>-lb -coins</code>
+            <code>-lb -coins</code><br/>
+            <code>-lb -legacy</code>
         </td>
     </tr>
     <tr>
