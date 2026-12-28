@@ -348,28 +348,22 @@
         <td><code>-pickle</code></td>
     </tr>
     <tr>
-        <td><code>-ptrack</code></td>
-        <td>
-            Turn potato tracking on or off (off by default).<br/><br/>
-            While it is on, the bot tells you how many potatoes you won or lost over the last 1, 2, 4 and 24 hours after
-            each harvest, steal, gamble and correct quiz answer. Cooldown resets and shop purchases count too, but
-            rankups, prestiges and eating
-            don't.<br/><br/>
-            <i>Nothing is recorded while it is off, and turning it off deletes your potato history.</i>
-        </td>
-        <td>
-            <code>-ptrack</code><br/>
-            <code>-ptrack on</code><br/>
-            <code>-ptrack off</code>
-        </td>
-    </tr>
-    <tr>
         <td><code>-pstats</code></td>
         <td>
-            Show how many potatoes you won or lost over the last 1, 2, 4 and 24 hours.<br/><br/>
-            <i>Requires potato tracking, see <code>-ptrack</code>.</i>
+            Show how many potatoes you won or lost over the last 1, 2, 4, 12 and 24 hours.<br/><br/>
+            Optional parameter: <code>[@user]</code><br/><br/>
+            Everything that changes your PotatBotat balance counts, in any channel: harvests, thefts, quizzes, but also
+            shop purchases, rankups and prestiges.<br/>
+            The bot also tells you after each harvest, steal, gamble and correct quiz answer.<br/><br/>
+            <i>The history starts the first time the bot sees you farm, or when someone looks you up. It stops after a
+                week without farming in the channel. Durations with no history yet are not shown, and those with the
+                same
+                result as the previous one are skipped.</i>
         </td>
-        <td><code>-pstats</code></td>
+        <td>
+            <code>-pstats</code><br/>
+            <code>-pstats @user</code>
+        </td>
     </tr>
     <tr>
         <td><code>-trampleme</code></td>
